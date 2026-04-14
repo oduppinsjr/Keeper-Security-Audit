@@ -1,0 +1,30 @@
+# =============================================================================
+#  .gitignore — Keeper Security Audit Mailer
+#  Keeps secrets and machine-specific files out of source control.
+# =============================================================================
+
+# Live environment config (contains real credentials — NEVER commit this)
+.env
+
+# Keeper audit data snapshot (contains real user email addresses)
+security-data.json
+
+# Legacy secure-credential stores
+graph-config.json
+smtp-cred.xml
+*.xml
+
+# HTML preview output files (generated locally, not needed in repo)
+preview-*.html
+previews/
+
+# Logo/brand image files in img/ (local assets — add your own, don't commit them)
+img/*
+!img/README.md
+
+# Windows / editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.bak
